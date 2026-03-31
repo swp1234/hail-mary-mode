@@ -26,7 +26,7 @@
   for (var qi = 0; qi < 12; qi++) {
     QUESTIONS.push({
       id: qi,
-      icon: ['\u{23F0}', '\u{1F4A5}', '\u{1F4BB}', '\u{1F465}', '\u{1F4CB}', '\u{1F525}', '\u{1F4E2}', '\u{1F6A8}', '\u{1F3AF}', '\u{1F4C8}', '\u{1F512}', '\u{2728}'][qi],
+      icon: ['\u{1F6F0}', '\u{1F50B}', '\u{1F9EC}', '\u{1F9EA}', '\u{1F4D0}', '\u{1F91D}', '\u{1F6E0}', '\u{1F4E1}', '\u{1F9ED}', '\u{2696}', '\u{2728}', '\u{1F30D}'][qi],
       questionKey: 'question.' + qi,
       optionKeys: ['question.' + qi + 'a', 'question.' + qi + 'b', 'question.' + qi + 'c', 'question.' + qi + 'd']
     });
